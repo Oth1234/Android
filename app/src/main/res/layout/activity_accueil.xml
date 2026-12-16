@@ -1,0 +1,59 @@
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:id="@+id/root"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/travaux_pratiques"
+            android:textSize="24sp" />
+
+        <Button
+            android:id="@+id/btnTp01"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:text="@string/tp01" />
+
+        <Button
+            android:id="@+id/btnTp02"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:text="@string/tp02" />
+
+        <Button
+            android:id="@+id/btnTp03"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:enabled="false"
+            android:text="@string/tp03" />
+
+        <Button
+            android:id="@+id/btnTp04"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp04" />
+
+        <Button
+            android:id="@+id/btnTp05"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp05" />
+
+        <Button
+            android:id="@+id/btnTp08"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp08" />
+    </LinearLayout>
+</ScrollView>

@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">TP04</string>
+    <string name="travaux_pratiques">Travaux pratiques</string>
+    <string name="tp01">TP01</string>
+    <string name="tp02">TP02</string>
+    <string name="tp03">TP03</string>
+    <string name="tp04">TP04</string>
+    <string name="tp05">TP05</string>
+    <string name="gestion_etudiants">Gestion des étudiants</string>
+    <string name="classe">CI 2</string>
+    <string name="tableau_bord">Tableau de bord</string>
+    <string name="etudiants">Étudiants</string>
+    <string name="groupes">Groupes</string>
+    <string name="notes">Notes</string>
+    <string name="absences">Absences</string>
+    <string name="selection_rubrique">Sélectionner une rubrique.</string>
+
+    <string name="tp08">TP08</string>
+    <string name="inscription">Inscription</string>
+    <string name="nom_complet">Nom complet</string>
+    <string name="email">E-mail</string>
+    <string name="filiere">Filière</string>
+    <string name="presentiel">Présentiel</string>
+    <string name="distance">À distance</string>
+    <string name="conditions">J’accepte les conditions</string>
+    <string name="valider">Valider</string>
+    <string name="nom_obligatoire">Nom obligatoire</string>
+    <string name="email_invalide">Adresse e-mail invalide</string>
+    <string name="choix_obligatoires">Choisir une modalité et accepter les conditions</string>
+    <string name="inscription_validee">Inscription validée</string>
+    <string name="recap_inscription">%1$s\n%2$s\n%3$s — %4$s</string>
+</resources>
