@@ -29,4 +29,50 @@
     <string name="choix_obligatoires">Choisir une modalité et accepter les conditions</string>
     <string name="inscription_validee">Inscription validée</string>
     <string name="recap_inscription">%1$s\n%2$s\n%3$s — %4$s</string>
+
+    <string name="tp09">TP09</string>
+    <string name="profil_etudiant">Profil étudiant</string>
+    <string name="nom">Nom</string>
+    <string name="ouvrir_profil">Ouvrir le profil</string>
+    <string name="etudiant">Étudiant</string>
+    <string name="bienvenue">Bienvenue, %1$s</string>
+    <string name="profil_pret">Votre profil est prêt.</string>
+    <string name="retour">Retour</string>
+
+    <string name="tp10">TP10</string>
+    <string name="effectif">Effectif : %1$d</string>
+    <string name="groupe_selectionne">Groupe %1$s</string>
+
+    <string name="tp11">TP11</string>
+    <string name="catalogue">Catalogue</string>
+    <string name="clavier">Clavier</string>
+    <string name="souris">Souris</string>
+    <string name="ecran">Écran</string>
+    <string name="prix_dh">%1$s DH</string>
+    <string name="produit_selectionne">%1$s : %2$s DH</string>
+
+    <string name="tp12">TP12</string>
+    <string name="profil">Profil</string>
+    <string name="titre_profil">Mon profil</string>
+    <string name="nom_etudiant">Salma Alami</string>
+    <string name="filiere_etudiant">CI 2 — ISMAGI</string>
+    <string name="action_modifier">Modifier</string>
+    <string name="modification_profil">Modification du profil</string>
+
+    <string name="tp13">TP13</string>
+    <string name="progression">Progression</string>
+    <string name="pourcentage">%1$d %%</string>
+    <string name="description_progression">Progression : %1$d %%</string>
+    <string name="augmenter">Augmenter de 10 %</string>
+
+    <string name="tp14">TP14</string>
+    <string name="carnet">Carnet personnel</string>
+    <string name="note">Note</string>
+    <string name="enregistrer">Enregistrer</string>
+    <string name="effacer">Effacer</string>
+    <string name="enregistre">Enregistré</string>
+    <string name="efface">Effacé</string>
+    <string name="erreur_lecture">Lecture impossible</string>
+    <string name="erreur_ecriture">Écriture impossible</string>
+    <string name="erreur_effacement">Effacement impossible</string>
 </resources>

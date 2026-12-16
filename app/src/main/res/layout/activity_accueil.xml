@@ -55,5 +55,41 @@
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:text="@string/tp08" />
+
+        <Button
+            android:id="@+id/btnTp09"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp09" />
+
+        <Button
+            android:id="@+id/btnTp10"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp10" />
+
+        <Button
+            android:id="@+id/btnTp11"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp11" />
+
+        <Button
+            android:id="@+id/btnTp12"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp12" />
+
+        <Button
+            android:id="@+id/btnTp13"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp13" />
+
+        <Button
+            android:id="@+id/btnTp14"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="@string/tp14" />
     </LinearLayout>
 </ScrollView>

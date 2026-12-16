@@ -1,0 +1,6 @@
+<resources>
+    <color name="card_background">#142C48</color>
+    <color name="card_text">#E8F0FA</color>
+    <color name="progress_arc">#9ACBFF</color>
+    <color name="progress_track">#494953</color>
+</resources>

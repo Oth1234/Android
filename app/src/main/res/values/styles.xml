@@ -1,0 +1,10 @@
+<resources>
+    <style name="TitreEcran">
+        <item name="android:textSize">24sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <style name="TitreProfil" parent="TitreEcran">
+        <item name="android:textColor">@color/card_text</item>
+    </style>
+</resources>

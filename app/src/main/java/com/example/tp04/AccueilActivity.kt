@@ -21,5 +21,29 @@ class AccueilActivity : AppCompatActivity() {
         findViewById<Button>(R.id.btnTp08).setOnClickListener {
             startActivity(Intent(this, Tp08Activity::class.java))
         }
+
+        findViewById<Button>(R.id.btnTp09).setOnClickListener {
+            startActivity(Intent(this, Tp09Activity::class.java))
+        }
+
+        findViewById<Button>(R.id.btnTp10).setOnClickListener {
+            startActivity(Intent(this, Tp10Activity::class.java))
+        }
+
+        findViewById<Button>(R.id.btnTp11).setOnClickListener {
+            startActivity(Intent(this, Tp11Activity::class.java))
+        }
+
+        findViewById<Button>(R.id.btnTp12).setOnClickListener {
+            startActivity(Intent(this, Tp12Activity::class.java))
+        }
+
+        findViewById<Button>(R.id.btnTp13).setOnClickListener {
+            startActivity(Intent(this, Tp13Activity::class.java))
+        }
+
+        findViewById<Button>(R.id.btnTp14).setOnClickListener {
+            startActivity(Intent(this, Tp14Activity::class.java))
+        }
     }
 }
