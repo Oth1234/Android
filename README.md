@@ -1,4 +1,4 @@
-# Travaux pratiques Android — Kotlin et XML
+# Travaux pratiques Android  Kotlin et XML
 
 Cette application regroupe les exercices Android dans un seul projet. Le menu **Travaux pratiques** donne accès aux écrans ci-dessous. Le bouton Retour d’Android ramène à l’écran précédent.
 
